@@ -1,7 +1,7 @@
-Welcome to the infobot wiki!
+##Welcome to the infobot wiki!
 
-#[Project Events]
+0.[[Project Events]]
 
-#[Notes]
+0.[[Notes]]
 
-#[Todo]
+0.[[Todo]]
